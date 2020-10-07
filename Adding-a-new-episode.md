@@ -5,7 +5,7 @@
 ### Podcast
 1. Go to the episode page on Buzzsprout.
 1. Press the _Embed this ONE episode_ link and then copy the embed code using the button.
-1. Go to `_includes/podcast-embed.html` on GitHub.
+1. Go to [_includes/podcast-embed.html](https://github.com/pglevy/mm4t-site/blob/master/_includes/podcast-embed.html) on GitHub.
 1. Press the _Edit_ button to enter edit mode.
 1. Replace all the existing embed code with the new embed by pasting it.
 1. Add a short message (like _Updated to episode 20_) in the first text field in the _Commit changes_ section.
