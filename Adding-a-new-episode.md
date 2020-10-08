@@ -11,7 +11,7 @@
 1. Add a short message (like _Updated to episode 20_) in the first text field in the _Commit changes_ section.
 1. Press the _Commit changes_ button.
 
-After a few minutes, you should be able to refresh the live homepage and see the new episode in the _Latest episode_ section.
+After a few minutes, you should be able to refresh the live Home page and see the new episode in the _Latest episode_ section.
 
 ### YouTube
 1. Go to the episode page on YouTube.
@@ -23,7 +23,7 @@ After a few minutes, you should be able to refresh the live homepage and see the
 1. Add a short message (like _Updated to episode 20_) in the first text field in the _Commit changes_ section.
 1. Press the _Commit changes_ button.
 
-After a few minutes, you should be able to refresh the live homepage and see the new episode in the _Latest video_ section.
+After a few minutes, you should be able to refresh the live Home page and see the new episode in the _Latest video_ section.
 
 ## Updating the episodes page
 
@@ -38,4 +38,9 @@ After a few minutes, you should be able to refresh the live homepage and see the
 - Date
 - Description
 - Embed code (This is the same embed code used on the home page.)
-7. Copy the episode name "slug" from the embed code URL and add it to the file name. 
+7. Copy the episode name "slug" from the embed code URL and add it to the file name. (You should end up with something like this: `2020-09-03-16-why-you-should-start-your-business-as-a-teen-pt-2.md`. Note the dash between the end of the date and the beginning of the episode name.)
+1. Press the _Commit new file_ button.
+
+After a few minutes, you should be able to refresh the live Episodes page and see the new episode at the top.
+
+Note that if the episode date is in the future, the site will not display it by default. 
