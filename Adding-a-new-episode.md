@@ -24,3 +24,18 @@ After a few minutes, you should be able to refresh the live homepage and see the
 1. Press the _Commit changes_ button.
 
 After a few minutes, you should be able to refresh the live homepage and see the new episode in the _Latest video_ section.
+
+## Updating the episodes page
+
+1. Go to the [_posts](https://github.com/pglevy/mm4t-site/tree/master/_posts) folder.
+1. Press the _Edit_ button for an existing episode and copy all the content.
+1. Go back to _posts, click the _Add File_ button, and select _Add new file_.
+1. Name the new file with just the date first, for example `2020-09-29.md`. (_Remember to include the .md file extension._)
+1. Paste the content from the old file into the new file.
+1. Replace the following content items with information from the new episode:
+- Title
+- External-url
+- Date
+- Description
+- Embed code (This is the same embed code used on the home page.)
+7. Copy the episode name "slug" from the embed code URL and add it to the file name. 
