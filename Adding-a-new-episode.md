@@ -1,5 +1,6 @@
 ## Before you get started
 * Make sure the new episode is set up on Buzzsprout.
+* If you're adding a new video, make sure it's set up on YouTube.
 
 ## Updating the home page
 ### Podcast
@@ -43,4 +44,4 @@ After a few minutes, you should be able to refresh the live Home page and see th
 
 After a few minutes, you should be able to refresh the live Episodes page and see the new episode at the top.
 
-Note that if the episode date is in the future, the site will not display it by default. 
+Note that if the episode date is in the future, the site will not display it by default.
