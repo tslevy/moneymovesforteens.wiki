@@ -26,6 +26,12 @@ After a few minutes, you should be able to refresh the live Home page and see th
 
 After a few minutes, you should be able to refresh the live Home page and see the new episode in the _Latest video_ section.
 
+### Updating the descriptions
+1. Go to the [index file](https://github.com/pglevy/mm4t-site/blob/master/index.md).
+1. Press the _Edit_ button.
+1. Copy and paste the descriptions into the relevant _front matter_ sections. (Be sure to paste the content inside the double quotes.)
+1. Save your changes.
+
 ## Updating the episodes page
 
 1. Go to the [_posts](https://github.com/pglevy/mm4t-site/tree/master/_posts) folder.
